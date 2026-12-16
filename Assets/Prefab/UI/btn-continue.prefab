@@ -121,20 +121,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1611305324601161808}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 6628373493872817719, guid: d874bba4fb56e934286839663ce3ff74,
-          type: 3}
-        m_TargetAssemblyTypeName: UIManagerStart, Assembly-CSharp
-        m_MethodName: LoadGame
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &7025558381938516955
 MonoBehaviour:
   m_ObjectHideFlags: 0
